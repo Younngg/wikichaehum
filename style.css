@@ -1,0 +1,68 @@
+body {
+  font-family: "Pretendard", "Noto Sans KR", sans-serif;
+  background-color: #efefef;
+  color: #111;
+  margin: 0;
+  padding: 40px 0;
+  line-height: 1.8;
+}
+
+/* 전체 내용 박스 */
+.container {
+  width: 800px;
+  margin: 0 auto;
+  background-color: white;
+  padding: 48px;
+  box-sizing: border-box;
+}
+
+/* 제목 */
+h1 {
+  font-size: 42px;
+  margin-bottom: 24px;
+}
+
+h2 {
+  font-size: 26px;
+  margin-top: 48px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+/* 문단 */
+p {
+  margin-bottom: 20px;
+}
+
+/* 링크 */
+a {
+  color: #2563eb;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* 목차 리스트 */
+ul {
+  padding-left: 24px;
+}
+
+li {
+  margin-bottom: 10px;
+}
+
+/* 상단 메뉴 */
+.top-menu {
+  margin-bottom: 30px;
+  font-size: 15px;
+}
+
+/* 정보 박스 */
+.info-box {
+  border: 1px solid #ddd;
+  background-color: #f8f8f8;
+  padding: 20px;
+  margin: 30px 0;
+}
